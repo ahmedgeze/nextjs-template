@@ -1,0 +1,5 @@
+export interface DemoResponse {
+  message: string;
+  timestamp: string;
+  status: string;
+}
